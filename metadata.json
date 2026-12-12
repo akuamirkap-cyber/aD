@@ -1,0 +1,6 @@
+{
+  "name": "Ouninpohja · Rally Finland",
+  "description": "Cinematic rally drift simulator featuring Finnish gravel and tarmac stages, animated cockpit, fluid volumetric tyre smoke, and Indonesian WRC co-driver pacenotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
